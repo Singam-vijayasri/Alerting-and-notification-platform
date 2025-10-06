@@ -1,0 +1,16 @@
+
+Contents of this package:
+- app.py : Flask app entrypoint
+- models.py : SQLAlchemy models
+- services/ : delivery & scheduler logic (Strategy pattern)
+- controllers/ : admin & user blueprints (APIs)
+- seed.py : create seed data
+- analytics.py : analytics endpoint
+- README.md, requirements.txt, LICENSE
+
+How to run (recap):
+$ python3 -m venv venv
+$ source venv/bin/activate
+$ pip install -r requirements.txt
+$ python app.py
+Then use the endpoints described in README.md
